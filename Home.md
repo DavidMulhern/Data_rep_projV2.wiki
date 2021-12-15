@@ -10,6 +10,11 @@ Project - Dec 2021
 
 Lecturer: Dr. Martin Kenirons
 
+# To use application please run:
+
+* npm install
+* npm run build
+
 # Application description
 This is MERN stack application,
 
